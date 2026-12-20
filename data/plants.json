@@ -1,0 +1,74 @@
+[
+  {
+    "id": "2f2cd0f0-d9ac-4ffb-87bf-045eba9c5154",
+    "name": "Snake plant",
+    "species": "Dracaena trifasciata",
+    "waterEveryDays": 14,
+    "lastWatered": "2026-11-28",
+    "location": "Bedroom",
+    "needsDirectSun": false
+  },
+  {
+    "id": "6a1630dd-30b3-4dc4-b275-705fc00976db",
+    "name": "Basil",
+    "species": "Ocimum basilicum",
+    "waterEveryDays": 2,
+    "lastWatered": "2026-12-16",
+    "location": "Kitchen",
+    "needsDirectSun": true
+  },
+  {
+    "id": "666210cc-5312-42a4-bbc4-5c53f28d9365",
+    "name": "Aloe vera",
+    "species": "Aloe vera",
+    "waterEveryDays": 14,
+    "lastWatered": "2026-12-16",
+    "location": "Living room",
+    "needsDirectSun": true
+  },
+  {
+    "id": "92702aeb-5925-4381-90c6-a762fc2115b7",
+    "name": "Peace lily",
+    "species": "Spathiphyllum wallisii",
+    "waterEveryDays": 5,
+    "lastWatered": "2026-12-16",
+    "location": "Office",
+    "needsDirectSun": false
+  },
+  {
+    "id": "72d487f2-a598-49a0-9c57-6bd4bf7039fc",
+    "name": "Fiddle-leaf fig",
+    "species": "Ficus lyrata",
+    "waterEveryDays": 7,
+    "lastWatered": "2026-12-16",
+    "location": "Living room",
+    "needsDirectSun": false
+  },
+  {
+    "id": "a0977daf-0853-4b1f-b56a-35cea59136f9",
+    "name": "Rosemary",
+    "species": "Salvia rosmarinus",
+    "waterEveryDays": 5,
+    "lastWatered": "2026-12-16",
+    "location": "Balcony",
+    "needsDirectSun": true
+  },
+  {
+    "id": "c7029b9e-e5d9-4a0c-a258-f91963d4c89e",
+    "name": "Barrel cactus",
+    "species": "Echinocactus grusonii",
+    "waterEveryDays": 21,
+    "lastWatered": "2026-12-16",
+    "location": "Balcony",
+    "needsDirectSun": true
+  },
+  {
+    "id": "a51b1844-3d7b-445b-9ffc-f79d2a45859c",
+    "name": "ZZ plant",
+    "species": "Zamioculcas zamiifolia",
+    "waterEveryDays": 14,
+    "lastWatered": "2026-12-16",
+    "location": "Office",
+    "needsDirectSun": false
+  }
+]

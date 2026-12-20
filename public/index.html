@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plant Care Tracker</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <h1>Plant Care Tracker</h1>
+    <p>See which plant needs water next, sorted by urgency.</p>
+  </header>
+
+  <main class="layout">
+    <section class="panel" aria-labelledby="add-title">
+      <h2 id="add-title">Add a plant</h2>
+      <form id="plant-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Monstera" autocomplete="off">
+
+        <label for="species">Species</label>
+        <input id="species" name="species" type="text" placeholder="Monstera deliciosa" autocomplete="off">
+
+        <label for="waterEveryDays">Water every (days)</label>
+        <input id="waterEveryDays" name="waterEveryDays" type="number" min="1" max="365" placeholder="7">
+
+        <label for="lastWatered">Last watered</label>
+        <input id="lastWatered" name="lastWatered" type="date">
+
+        <label for="location-select">Location</label>
+        <select id="location-select" name="locationChoice">
+          <option value="">Choose location</option>
+          <option value="__new__">Add new location...</option>
+        </select>
+        <input id="location-new" class="new-location" name="locationNew" type="text" maxlength="60" placeholder="Type a new location" autocomplete="off" hidden>
+
+        <label class="check">
+          <input id="needsDirectSun" name="needsDirectSun" type="checkbox">
+          Needs direct sun
+        </label>
+
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+        <button type="submit">Save plant</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="list-title">
+      <div class="list-head">
+        <h2 id="list-title">Your plants</h2>
+        <label class="filter">
+          Location
+          <select id="filter">
+            <option value="">All locations</option>
+          </select>
+        </label>
+      </div>
+      <p id="list-status" class="list-status" role="status"></p>
+      <ul id="plant-list" class="plant-list"></ul>
+    </section>
+  </main>
+
+    <script src="/app.js" defer></script>
+</body>
+</html>
