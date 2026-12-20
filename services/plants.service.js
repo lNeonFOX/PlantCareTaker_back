@@ -15,7 +15,6 @@ async function findOr404(id) {
   return plant;
 }
 
-// Business rule: the same plant name cannot repeat in one location -> 409.
 async function assertNoDuplicate(data, ignoreId) {
   const plants = await repo.findAll();
   const duplicate = plants.some(
@@ -47,7 +46,6 @@ export async function list({ location, sun, search, sort, order, page, limit }) 
     const x = valueOf(a);
     const y = valueOf(b);
     const result = typeof x === 'string' ? x.localeCompare(y) : x - y;
-    // tie-break by name so pages stay stable
     return result !== 0 ? result * direction : a.name.localeCompare(b.name);
   });
 
@@ -86,7 +84,7 @@ export async function replace(id, data) {
 export async function patch(id, changes) {
   const existing = await findOr404(id);
   const merged = { ...existing, ...changes };
-  const errors = validatePlantData(merged); // the final record must stay valid
+  const errors = validatePlantData(merged);
   if (errors.length > 0) throw new ValidationError(errors);
   await assertNoDuplicate(merged, id);
   return repo.replaceById(id, merged);

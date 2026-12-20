@@ -31,7 +31,6 @@ async function readAll() {
   }
 }
 
-// Serializes write operations so two requests cannot overwrite each other.
 let queue = Promise.resolve();
 function withLock(task) {
   const run = queue.then(task);

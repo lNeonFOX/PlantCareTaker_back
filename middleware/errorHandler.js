@@ -1,7 +1,6 @@
 import { STATUS_CODES } from 'node:http';
 import { HttpError } from '../utils/errors.js';
 
-// Four arguments are required, otherwise Express does not treat this as an error handler.
 export function errorHandler(err, req, res, next) {
   if (res.headersSent) return next(err);
 

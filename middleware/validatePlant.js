@@ -10,8 +10,6 @@ function sanitize(body) {
   return clean;
 }
 
-// validatePlantBody()                -> POST, PUT (all fields required)
-// validatePlantBody({ partial: true }) -> PATCH (only sent fields are checked)
 export function validatePlantBody({ partial = false } = {}) {
   return (req, res, next) => {
     const body = req.body;

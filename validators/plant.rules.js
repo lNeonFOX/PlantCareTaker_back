@@ -17,7 +17,6 @@ function isValidDateString(value) {
   );
 }
 
-// partial = true (PATCH): only validate fields that were sent.
 export function validatePlantData(data, { partial = false } = {}) {
   const errors = [];
   const add = (field, message) => errors.push({ field, message });

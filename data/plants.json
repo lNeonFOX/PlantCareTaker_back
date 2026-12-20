@@ -9,15 +9,6 @@
     "needsDirectSun": false
   },
   {
-    "id": "6a1630dd-30b3-4dc4-b275-705fc00976db",
-    "name": "Basil",
-    "species": "Ocimum basilicum",
-    "waterEveryDays": 2,
-    "lastWatered": "2026-12-16",
-    "location": "Kitchen",
-    "needsDirectSun": true
-  },
-  {
     "id": "666210cc-5312-42a4-bbc4-5c53f28d9365",
     "name": "Aloe vera",
     "species": "Aloe vera",
@@ -158,7 +149,7 @@
     "species": "Calathea orbifolia",
     "waterEveryDays": 5,
     "lastWatered": "2026-12-10",
-    "location": "Office",
+    "location": "Living room",
     "needsDirectSun": false
   },
   {
@@ -196,5 +187,14 @@
     "lastWatered": "2026-12-17",
     "location": "Kitchen",
     "needsDirectSun": true
+  },
+  {
+    "id": "a4c8f594-a4f3-4114-bac3-80ad43c33e83",
+    "name": "Test plant",
+    "species": "Testus plantus",
+    "waterEveryDays": 4,
+    "lastWatered": "2026-12-19",
+    "location": "Attic",
+    "needsDirectSun": false
   }
 ]

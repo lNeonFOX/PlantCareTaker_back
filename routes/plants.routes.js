@@ -6,7 +6,6 @@ import { methodNotAllowed } from '../middleware/methodNotAllowed.js';
 
 const router = Router();
 
-// "/stats" must be declared before "/:id", otherwise "stats" would be treated as an id.
 router.route('/stats')
   .get(controller.stats)
   .all(methodNotAllowed('GET'));
