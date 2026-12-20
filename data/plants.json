@@ -4,7 +4,7 @@
     "name": "Snake plant",
     "species": "Dracaena trifasciata",
     "waterEveryDays": 14,
-    "lastWatered": "2026-11-28",
+    "lastWatered": "2026-12-20",
     "location": "Bedroom",
     "needsDirectSun": false
   },
@@ -58,7 +58,7 @@
     "name": "Barrel cactus",
     "species": "Echinocactus grusonii",
     "waterEveryDays": 21,
-    "lastWatered": "2026-12-16",
+    "lastWatered": "2026-12-20",
     "location": "Balcony",
     "needsDirectSun": true
   },
@@ -70,5 +70,131 @@
     "lastWatered": "2026-12-16",
     "location": "Office",
     "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b01",
+    "name": "Monstera",
+    "species": "Monstera deliciosa",
+    "waterEveryDays": 7,
+    "lastWatered": "2026-12-14",
+    "location": "Living room",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b02",
+    "name": "Pothos",
+    "species": "Epipremnum aureum",
+    "waterEveryDays": 7,
+    "lastWatered": "2026-12-12",
+    "location": "Bedroom",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b03",
+    "name": "Spider plant",
+    "species": "Chlorophytum comosum",
+    "waterEveryDays": 6,
+    "lastWatered": "2026-12-15",
+    "location": "Kitchen",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b04",
+    "name": "Jade plant",
+    "species": "Crassula ovata",
+    "waterEveryDays": 14,
+    "lastWatered": "2026-12-01",
+    "location": "Office",
+    "needsDirectSun": true
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b05",
+    "name": "Lavender",
+    "species": "Lavandula angustifolia",
+    "waterEveryDays": 7,
+    "lastWatered": "2026-12-17",
+    "location": "Balcony",
+    "needsDirectSun": true
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b06",
+    "name": "Boston fern",
+    "species": "Nephrolepis exaltata",
+    "waterEveryDays": 3,
+    "lastWatered": "2026-12-18",
+    "location": "Bathroom",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b07",
+    "name": "Rubber plant",
+    "species": "Ficus elastica",
+    "waterEveryDays": 10,
+    "lastWatered": "2026-12-20",
+    "location": "Living room",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b08",
+    "name": "Mint",
+    "species": "Mentha spicata",
+    "waterEveryDays": 2,
+    "lastWatered": "2026-12-19",
+    "location": "Kitchen",
+    "needsDirectSun": true
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b09",
+    "name": "Orchid",
+    "species": "Phalaenopsis amabilis",
+    "waterEveryDays": 7,
+    "lastWatered": "2026-12-13",
+    "location": "Bedroom",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b10",
+    "name": "Calathea",
+    "species": "Calathea orbifolia",
+    "waterEveryDays": 5,
+    "lastWatered": "2026-12-10",
+    "location": "Office",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b11",
+    "name": "Cast iron plant",
+    "species": "Aspidistra elatior",
+    "waterEveryDays": 12,
+    "lastWatered": "2026-12-05",
+    "location": "Hallway",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b12",
+    "name": "Echeveria",
+    "species": "Echeveria elegans",
+    "waterEveryDays": 18,
+    "lastWatered": "2026-12-02",
+    "location": "Balcony",
+    "needsDirectSun": true
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b13",
+    "name": "Parlor palm",
+    "species": "Chamaedorea elegans",
+    "waterEveryDays": 8,
+    "lastWatered": "2026-12-11",
+    "location": "Hallway",
+    "needsDirectSun": false
+  },
+  {
+    "id": "b1e4c7a2-3f5d-4e8a-9c01-7d2a6f4e1b14",
+    "name": "Tomato seedling",
+    "species": "Solanum lycopersicum",
+    "waterEveryDays": 3,
+    "lastWatered": "2026-12-17",
+    "location": "Kitchen",
+    "needsDirectSun": true
   }
 ]

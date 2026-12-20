@@ -201,3 +201,16 @@ button:disabled { opacity: 0.6; cursor: wait; }
   .layout { grid-template-columns: 1fr; }
   .masthead h1 { font-size: 1.8rem; }
 }
+/* Assignment 2 additions */
+.toolbar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.toolbar input, .toolbar select { padding: 0.45rem 0.55rem; border: 1px solid var(--line); border-radius: 6px; font: inherit; background: #fff; }
+.toolbar input { flex: 1 1 12rem; }
+.pagination { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1rem; }
+.pagination button { width: auto; margin: 0; padding: 0.4rem 0.9rem; }
+.actions { flex-wrap: wrap; }
+.actions button { white-space: nowrap; }
+#cancel-edit { background: transparent; color: var(--muted); border: 1px solid var(--line); }
+#cancel-edit:hover { background: var(--paper); }
+.details-panel { margin: 0.75rem 0; display: grid; gap: 0.25rem; }
+.details-panel .close-btn { width: auto; justify-self: start; padding: 0.25rem 0.7rem; font-size: 0.85rem; }
+.details-panel[hidden] { display: none; }

@@ -41,25 +41,49 @@
         </label>
 
         <p id="form-error" class="form-error" role="alert" hidden></p>
-        <button type="submit">Save plant</button>
+        <button id="submit-btn" type="submit">Save plant</button>
+        <button id="cancel-edit" type="button" hidden>Cancel edit</button>
       </form>
     </section>
 
     <section aria-labelledby="list-title">
-      <div class="list-head">
-        <h2 id="list-title">Your plants</h2>
-        <label class="filter">
-          Location
-          <select id="filter">
-            <option value="">All locations</option>
-          </select>
-        </label>
+      <h2 id="list-title">Your plants</h2>
+      <p id="stats" class="list-status"></p>
+
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search name or species" autocomplete="off">
+        <select id="filter" aria-label="Filter by location">
+          <option value="">All locations</option>
+        </select>
+        <select id="sort" aria-label="Sort by">
+          <option value="nextWatering">Next watering</option>
+          <option value="name">Name</option>
+          <option value="waterEveryDays">Water interval</option>
+          <option value="lastWatered">Last watered</option>
+        </select>
+        <select id="order" aria-label="Sort direction">
+          <option value="asc">Ascending</option>
+          <option value="desc">Descending</option>
+        </select>
+        <select id="limit" aria-label="Items per page">
+          <option value="5">5 per page</option>
+          <option value="10">10 per page</option>
+          <option value="20">20 per page</option>
+        </select>
       </div>
+
       <p id="list-status" class="list-status" role="status"></p>
+      <div id="details" class="panel details-panel" hidden></div>
       <ul id="plant-list" class="plant-list"></ul>
+
+      <nav class="pagination" aria-label="Pagination">
+        <button id="prev" type="button">Previous</button>
+        <span id="page-info"></span>
+        <button id="next" type="button">Next</button>
+      </nav>
     </section>
   </main>
 
-    <script src="/app.js" defer></script>
+  <script src="/app.js" defer></script>
 </body>
 </html>
